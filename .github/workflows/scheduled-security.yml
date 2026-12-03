@@ -31,7 +31,7 @@ jobs:
           distribution: temurin
           java-version: "11"
       - name: Java dependency scan
-        uses: anchore/scan-action@v4
+        uses: anchore/scan-action@v7
         with:
           path: "java"
           fail-build: false

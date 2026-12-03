@@ -166,7 +166,7 @@ jobs:
       - name: Semgrep scan
         run: pipx run semgrep --config auto --error src/main/java
       - name: Dependency vulnerability scan (grype)
-        uses: anchore/scan-action@v4
+        uses: anchore/scan-action@v7
         with:
           path: "java"
           fail-build: false   # the vulnerable pin is planted on purpose; report it, do not fail
