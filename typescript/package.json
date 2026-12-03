@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.10",
-    "@cyclonedx/cdxgen": "12.8.4",
+    "@cyclonedx/cdxgen": "12.9.3",
     "@eslint/js": "10.0.1",
     "@stryker-mutator/core": "10.0.0",
     "@stryker-mutator/mocha-runner": "10.0.0",
