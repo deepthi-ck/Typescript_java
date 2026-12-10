@@ -37,7 +37,7 @@
     "tar": "6.1.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.10",
+    "@biomejs/biome": "2.6.10",
     "@cyclonedx/cdxgen": "12.8.4",
     "@eslint/js": "10.0.1",
     "@stryker-mutator/core": "10.0.0",
