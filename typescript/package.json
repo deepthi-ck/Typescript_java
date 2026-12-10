@@ -40,7 +40,7 @@
     "@biomejs/biome": "2.5.10",
     "@cyclonedx/cdxgen": "12.8.4",
     "@eslint/js": "10.0.1",
-    "@stryker-mutator/core": "10.0.0",
+    "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/mocha-runner": "10.0.0",
     "@types/chai": "4.3.5",
     "@types/lodash": "4.14.202",
